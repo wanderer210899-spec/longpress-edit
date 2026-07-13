@@ -1,0 +1,11 @@
+{
+    "display_name": "Long-press Edit",
+    "loading_order": 100,
+    "js": "index.js",
+    "css": "style.css",
+    "author": "",
+    "version": "0.1.2",
+    "homePage": "",
+    "auto_update": false,
+    "dependencies": []
+}

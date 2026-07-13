@@ -1,0 +1,7 @@
+/* Applied only while the extension is enabled (body class set by index.js). */
+
+/* iOS best-effort: suppress the share/copy callout on long-press over message text.
+   Full loupe suppression would require user-select: none, which is out of scope (spec). */
+body.longpress-edit-on .mes_text {
+    -webkit-touch-callout: none;
+}
